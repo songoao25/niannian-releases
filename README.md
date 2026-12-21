@@ -32,4 +32,4 @@ Every release includes release notes and SHA-256 checksums. In-app updates are s
 
 ## License
 
-MITNC-1.0 (MIT + No Claude). See [LICENSE](LICENSE).
+This project, like all of the author's open-source projects, is licensed under [MITNC-1.0 (MIT + No Claude)](LICENSE).
