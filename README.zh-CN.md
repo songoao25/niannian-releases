@@ -32,14 +32,6 @@
 - 本仓是念念唯一的官方安装包仓库。其他地方下载到的安装包请谨慎使用。
 - 使用问题与反馈：feedback@songsong.win
 
----
+## 许可证
 
-# Niannian — Official Downloads
-
-This repository hosts the official installers and release notes for **Niannian**, an AI role-play creation tool with long-term memory. It contains **no source code**.
-
-Official site: https://nian.songsong.win
-
-Download the latest build for your device from the **Releases** page. SHA-256 checksums are published with every release. In-app updates are supported; reinstalling the latest package over an existing install keeps your chats and data.
-
-Feedback: feedback@songsong.win
+本项目及作者个人全部开源项目均采用 [MITNC-1.0（MIT + No Claude）](LICENSE) 许可证。
